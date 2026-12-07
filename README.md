@@ -27,6 +27,7 @@ full Symfony web application.
 
 * [Documentation](https://symfony.com/doc/current/ai/index.html)
 * [Website](https://ai.symfony.com)
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 20.45M+ structured CSV datasets across 121 families via REST API and MCP.
 
 ## Sponsor
 
